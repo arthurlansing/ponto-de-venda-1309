@@ -10,15 +10,15 @@
 <body>
     <form method="POST">
         <label>loja iperfodastica 9000</label><br><br>
-        <label>Arroz</label>
+        <label>Arroz (R$25,00)</label>
         <input type="number" name="arroz"></input><br>
-        <label>Feijão</label>
+        <label>Feijão (R$8,00)</label>
         <input type="number" name="feijao"></input><br>
-        <label>Leite</label>
+        <label>Leite (R$4,50)</label>
         <input type="number" name="leite"></input><br>
-        <label>Pão de forma</label>
+        <label>Pão de forma (R$7,00)</label>
         <input type="number" name="pao-de-forma"></input><br>
-        <label>Mateiga</label>
+        <label>Mateiga (R$9,00)</label>
         <input type="number" name="manteiga"></input><br>
         
         
